@@ -3,7 +3,7 @@
   <img src="pin-on-pins-by-you-hd-auto-.gif" width="100%" height="290px" alt="Anime GIF" style="filter: grayscale(100%); border-radius: 12px;"/>
 </div> -->
 
-<!-- Dark Background Banner -->
+
 
 <!-- Left Aligned Banner -->
 <!-- <div align="left" style="background: #000000; padding: 20px 30px; border-radius: 12px; margin: 10px 0;">
