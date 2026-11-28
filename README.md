@@ -1,22 +1,4 @@
-<!-- Banner -->
-<!-- <div align="center">
-  <img src="pin-on-pins-by-you-hd-auto-.gif" width="100%" height="290px" alt="Anime GIF" style="filter: grayscale(100%); border-radius: 12px;"/>
-</div> -->
 
-
-
-<!-- Left Aligned Banner -->
-<!-- <div align="left" style="background: #000000; padding: 20px 30px; border-radius: 12px; margin: 10px 0;">
-  <p align="left">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Playfair+Display&size=36&duration=3000&pause=500&color=FFFFFF&center=false&vCenter=true&width=700&height=80&lines=Hey+there%2C+I'm+Divyang+Upreti;AI%2FML+%26+Software+Developer;Innovator+%7C+Problem+Solver" alt="Typing SVG" />
-  </p>
-</div> -->
-<!-- ====== PROFILE CARD ====== -->
-
-<!-- SVG Profile Card - Direct Root -->
-<!-- <div align="center">
-  <img src="profile-card.svg" width="100%" alt="Divyang Upreti Profile Card" style="border-radius: 12px; margin: 20px 0;"/>
-</div> -->
 
  <div align="center">
   <img src="galaxy-falling-stars-wuthering-waves-live-wallpape-hd-auto-.gif" width="100%" height="350px" alt="Banner GIF" style="filter: grayscale(100%); border-radius: 12px; margin: 10px 0; object-fit: cover;"/>
