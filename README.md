@@ -1,5 +1,3 @@
-
-
  <div align="center">
   <img src="galaxy-falling-stars-wuthering-waves-live-wallpape-hd-auto-.gif" width="100%" height="350px" alt="Banner GIF" style="filter: grayscale(100%); border-radius: 12px; margin: 10px 0; object-fit: cover;"/>
 </div>
