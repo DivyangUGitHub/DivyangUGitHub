@@ -1,7 +1,4 @@
 
- <div align="center">
-  <img src="galaxy-falling-stars-wuthering-waves-live-wallpape-hd-auto-.gif" width="100%" height="350px" alt="Banner GIF" style="filter: grayscale(100%); border-radius: 12px; margin: 10px 0; object-fit: cover;"/>
-</div>
 
 <!-- <picture data-importer="pacman">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DivyangUGitHub/DivyangUGitHub/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
