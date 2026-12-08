@@ -2,7 +2,7 @@
 """
 Render the profile README's cards as animated SVGs into cards/.
 
-Design: "Three Worlds", matched to github.com/DivyangUGitHub (paper, ink, and one colour per
+Design: "Three Worlds", matched to DivyangU (paper, ink, and one colour per
 world: BUILD blue, BRAND red, LEARN yellow; Instrument Serif, Geist, Geist Mono).
 
 Every card is a standalone SVG shown through <img>, so it can only use what GitHub
@@ -11,7 +11,7 @@ no external requests). Fonts are subset WOFFs in fonts/ (SIL OFL).
 
 Live numbers come from data/contributions.json (fetch_contributions.py). The
 brand and blog numbers are set by hand below; they come from data/stats.json in
-the github.com/DivyangUGitHub repo.
+the DivyangU repo.
 
 Run by .github/workflows/update-profile-art.yml after fetch_contributions.py.
 """
@@ -29,7 +29,7 @@ OUT = os.path.join(ROOT, "cards")
 FONTS = os.path.join(ROOT, "fonts")
 PORTRAIT = os.path.join(ROOT, "divyang-ascii.svg")
 
-# ---- hand-set numbers (update from github.com/DivyangUGitHub data/stats.json) --------
+# ---- hand-set numbers (update from DivyangU data/stats.json) --------
 
 
 # ---- brand tokens -----------------------------------------------------------
@@ -187,15 +187,15 @@ def hero():
   {text_lines(48, 338, ["I build intelligent systems with data,", "machine learning and engineering."], 27, f'font-family="{SANS}" font-size="18" fill="{INK_SOFT}"')}
 </g>
 <g class="f" {d(0.8)}>
-  <text x="48" y="396" font-family="{MONO}" font-size="13" fill="{INK}">github.com/DivyangUGitHub</text>
-  <text class="nu" x="235" y="396" font-family="{MONO}" font-size="13" fill="{TECH}">&#8599;</text>
+  <text x="48" y="396" font-family="{MONO}" font-size="13" fill="{INK}">DivyangU</text>
+  <text class="nu" x="123" y="396" font-family="{MONO}" font-size="13" fill="{TECH}">&#8599;</text>
 </g>
 <g transform="translate(520 46) scale({s}) translate(-20 -37)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
   {''.join(portrait)}
 </g>
 """
     write("hero.svg", svg(W, h, body, ["serif", "serif-i", "sans", "mono"],
-                          "Divyang Upreti. Fullstack engineer at Dock. I build intelligent systems with data, machine learning and engineering."))
+                          "Divyang Upreti. Data Science and AI Developer. I build intelligent systems with data, machine learning and engineering."))
 
 
 # ---- 2 · world tiles ----------------------------------------------------------
