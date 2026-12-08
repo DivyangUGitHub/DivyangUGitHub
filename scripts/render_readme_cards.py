@@ -92,7 +92,7 @@ def font_face(keys):
     for k in keys:
         fam, style, weight, fn = FONT_FILES[k]
         pattern = rf"@font-face\{{font-family:'{re.escape(fam)}';font-style:{style};font-weight:{weight};src:url\(data:font/woff;base64,([^)]*)\)"
-        b64 = next((m.group(1) for card in sorted(os.listdir(OUT)) if card.endswith('.svg') for m in [re.search(pattern, open(os.path.join(OUT, card)).read())] if m), None)
+        b64 = next((m.group(1) for card in sorted(os.listdir(OUT)) if card.endswith('.svg') for m in [re.search(pattern, open(os.path.join(OUT, card), encoding="utf-8").read())] if m), None)
         if b64 is None:
             continue
         out.append(
@@ -125,7 +125,7 @@ def svg(w, h, body, fonts, label, extra_css="", left=0, right=0, bottom=BOTTOM):
 def write(name, content):
     os.makedirs(OUT, exist_ok=True)
     path = os.path.join(OUT, name)
-    with open(path, "w") as f:
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write(content)
     print(f"wrote cards/{name} ({len(content) // 1024} KB)")
 
@@ -258,7 +258,7 @@ def activity(data):
     h = 340
     monthly = data["monthly"][-12:]
     best = max(monthly[:-1] or monthly, key=lambda m: m["total"])
-    top = max(1, best["total"])
+    top = max(1, max(m["total"] for m in monthly))
     x0, x1, base, maxh, gap = 40, 600, 292, 140, 10
     bw = (x1 - x0 - gap * (len(monthly) - 1)) / len(monthly)
     bars = []
@@ -325,7 +325,7 @@ def repo_card(i, name, desc, lang, color, stars):
     meta = f"{lang}  ·  ★ {stars}" if stars else f"{lang}  ·  explore"
     body = f"""
 <rect width="{REPO_W}" height="{REPO_H}" rx="14" fill="{PAPER}"/>
-<g class="r" {d(delay)}>
+<g>
   <rect x="24" y="30" width="8" height="8" rx="2" fill="{color}"/>
   <text x="40" y="39" font-family="{SANS}" font-weight="600" font-size="18" fill="{INK}">{escape(name)}</text>
   {text_lines(24, 72, wrap(desc, 34), 21, f'font-family="{SANS}" font-size="14" fill="{INK_SOFT}"')}
@@ -414,7 +414,7 @@ def repo_stars():
 
 
 if __name__ == "__main__":
-    data = json.load(open(DATA))
+    data = json.load(open(DATA, encoding="utf-8"))
     hero()
     tile("build", "BUILD", TECH, "#ffffff", "3", "focus areas",
          "Data science, machine learning and AI engineering.", 3.1, 0)
