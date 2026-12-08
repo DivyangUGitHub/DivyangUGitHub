@@ -1,6 +1,6 @@
 <!-- Design adapted from https://github.com/AVIVASHISHTA29/AVIVASHISHTA29. Cards are generated SVGs. -->
 <div align="center">
-<a href="https://divyang-u-portfolio.vercel.app/"><img src="./cards/hero.svg" width="100%" alt="Divyang Upreti — Data science and AI developer" /></a><br>
+<a href="https://divyang-u-portfolio.vercel.app/"><img src="./cards/hero.svg" width="100%" alt="Divyang Upreti — AI-ML Engineer" /></a><br>
 <a href="https://github.com/DivyangUGitHub#contribution-graph"><img src="./cards/heatmap.svg" width="100%" alt="GitHub contribution heatmap" /></a><br>
 <a href="https://github.com/DivyangUGitHub#contribution-graph"><img src="./cards/activity.svg" width="100%" alt="GitHub activity and streak" /></a><br>
 <a href="https://github.com/DivyangUGitHub?tab=repositories"><img src="./cards/build.svg" width="33.333%" alt="Build" /></a><a href="https://www.linkedin.com/in/divyang-upreti/"><img src="./cards/brand.svg" width="33.333%" alt="Brand" /></a><a href="https://github.com/DivyangUGitHub?tab=repositories"><img src="./cards/learn.svg" width="33.333%" alt="Learn" /></a><br>
