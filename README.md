@@ -8,5 +8,5 @@
 <a href="https://github.com/DivyangUGitHub?tab=repositories&amp;q=hotel"><img src="./cards/repo-hotel-nlp.svg?v=2" width="33.333%" alt="Hotel NLP" /></a><a href="https://github.com/DivyangUGitHub?tab=repositories&amp;q=portfolio"><img src="./cards/repo-portfolio.svg?v=2" width="33.333%" alt="Portfolio" /></a><a href="https://github.com/DivyangUGitHub?tab=repositories&amp;q=data"><img src="./cards/repo-data-science.svg?v=2" width="33.333%" alt="Data science" /></a>
 </div>
 <p align="center">
-<a href="https://github.com/DivyangUGitHub">github</a> &nbsp;/&nbsp; <a href="https://www.linkedin.com/in/divyang-upreti/">linkedin</a> &nbsp;/&nbsp; <a href="https://github.com/DivyangUGitHub?tab=repositories">projects</a>
+<a href="https://github.com/DivyangUGitHub">Github</a> &nbsp;/&nbsp; <a href="https://www.linkedin.com/in/divyang-upreti/">Linkedin</a> &nbsp;/&nbsp; <a href="https://github.com/DivyangUGitHub?tab=repositories">Projects</a>
 </p>
