@@ -33,7 +33,7 @@
     <stop offset=".5" stop-color="#2f55ff"/><stop offset=".58" stop-color="#111111"/>
     <stop offset="1" stop-color="#111111"/>
     <animateTransform attributeName="gradientTransform" type="translate" values="-600 0;600 0;600 0"
-      keyTimes="0;.45;1" dur="7s" begin="1.6s" repeatCount="indefinite"/>
+      keyTimes="0;.45;1" dur="5s" begin="1.6s" repeatCount="indefinite"/>
   </linearGradient>
 </defs>
 <rect width="880" height="420" rx="14" fill="#F3F3F1"/>
