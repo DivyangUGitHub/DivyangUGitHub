@@ -36,7 +36,7 @@
       keyTimes="0;.45;1" dur="7s" begin="1.6s" repeatCount="indefinite"/>
   </linearGradient>
 </defs>
-<rect width="880" height="420" rx="14" fill="#f3f3f1"/>
+<rect width="880" height="420" rx="14" fill=""/>
 <g class="f" style="animation-delay:0.00s">
   <rect class="live" x="48" y="49" width="8" height="8" rx="2" fill="#2f55ff"/>
   <text x="66" y="57" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1" fill="#6e6e73">Engineer</text>
