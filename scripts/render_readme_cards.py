@@ -1,20 +1,4 @@
 #!/usr/bin/env python3
-"""
-Render the profile README's cards as animated SVGs into cards/.
-
-Design: "Three Worlds", matched to DivyangU (paper, ink, and one colour per
-world: BUILD blue, BRAND red, LEARN yellow; Instrument Serif, Geist, Geist Mono).
-
-Every card is a standalone SVG shown through <img>, so it can only use what GitHub
-allows there: inline CSS animations, SMIL and fonts embedded as data URIs (no JS,
-no external requests). Fonts are subset WOFFs in fonts/ (SIL OFL).
-
-Live numbers come from data/contributions.json (fetch_contributions.py). The
-brand and blog numbers are set by hand below; they come from data/stats.json in
-the DivyangU repo.
-
-Run by .github/workflows/update-profile-art.yml after fetch_contributions.py.
-"""
 import base64
 import datetime
 import json
@@ -29,10 +13,7 @@ OUT = os.path.join(ROOT, "cards")
 FONTS = os.path.join(ROOT, "fonts")
 PORTRAIT = os.path.join(ROOT, "divyang-ascii.svg")
 
-# ---- hand-set numbers (update from DivyangU data/stats.json) --------
 
-
-# ---- brand tokens -----------------------------------------------------------
 PAPER = "#f3f3f1"
 PAPER_DEEP = "#e2e2de"
 INK = "#111111"
@@ -42,7 +23,7 @@ RULE = "#dcdcd7"
 TECH = "#2f55ff"
 STUDIO = "#ef3b2d"
 LEARN = "#ffc81a"
-W = 880  # full card width, GitHub's README column at 100%
+W = 880  
 
 SERIF = "'Instrument Serif', Georgia, serif"
 SANS = "Geist, system-ui, -apple-system, sans-serif"
@@ -102,9 +83,9 @@ def font_face(keys):
     return "".join(out)
 
 
-GAP = 12          # gap between cards, baked into the SVGs (GitHub's own spacing is uneven)
-BOTTOM = 12       # bottom padding per row, matching GAP
-COL = W / 3       # each card in a row of three is exactly a third of the column
+GAP = 12
+BOTTOM = 12    
+COL = W / 3      
 
 
 def svg(w, h, body, fonts, label, extra_css="", left=0, right=0, bottom=BOTTOM):
@@ -113,7 +94,7 @@ def svg(w, h, body, fonts, label, extra_css="", left=0, right=0, bottom=BOTTOM):
         body = f'<g transform="translate({left:.3f} 0)">{body}</g>'
     w, h = w + left + right, h + bottom
     css = font_face(fonts) + BASE_CSS + extra_css
-    if os.environ.get("STATIC"):  # preview: show every animation at its end state
+    if os.environ.get("STATIC"): 
         css += ".r,.f,.g,.p,.live,.n,.nu,.ti,.sl,.ai,.ro{animation:none!important;opacity:1!important;transform:none!important}.sh,.rg{display:none}"
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{w:.3f}" height="{h}" viewBox="0 0 {w:.3f} {h}" '
@@ -130,7 +111,7 @@ def write(name, content):
     print(f"wrote cards/{name} ({len(content) // 1024} KB)")
 
 
-def d(s):  # animation delay attribute
+def d(s):  
     return f'style="animation-delay:{s:.2f}s"'
 
 
@@ -151,7 +132,6 @@ def text_lines(x, y, lines, lh, attrs):
     )
 
 
-# ---- 1 · hero -----------------------------------------------------------------
 def hero():
     h = 420
     src = open(PORTRAIT).read()
@@ -159,7 +139,7 @@ def hero():
     n = len(rows)
     portrait = []
     for i, (y, txt) in enumerate(rows):
-        # rows "print" top to bottom like a slow terminal
+       
         portrait.append(
             f'<text class="f" style="animation-delay:{0.25 + i * 0.018:.3f}s;animation-duration:.35s" '
             f'xml:space="preserve" x="20" y="{y}" fill="{INK}" font-size="7.2" '
